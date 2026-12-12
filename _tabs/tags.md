@@ -1,5 +1,5 @@
 ---
 layout: tags
-icon: fas fa-tags
+icon: /assets/img/icon.png
 order: 2
 ---
